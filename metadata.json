@@ -1,0 +1,30 @@
+{
+    "name": "xz",
+    "version": "5.6.3",
+    "type": "binary",
+    "architecture": "x86_64",
+    "description": "XZ Utils - LZMA compression utilities and library",
+    "maintainer": "AnmiTaliDev <anmitali198@gmail.com>",
+    "license": "Public-Domain AND GPL-2.0-or-later",
+    "tags": [
+        "compression",
+        "xz",
+        "lzma",
+        "library",
+        "archiver",
+        "utility"
+    ],
+    "homepage": "https://tukaani.org/xz/",
+    "dependencies": [
+        "glibc"
+    ],
+    "conflicts": [],
+    "provides": [
+        "liblzma",
+        "lzma-utils"
+    ],
+    "replaces": [
+        "lzma"
+    ],
+    "conf": []
+}
